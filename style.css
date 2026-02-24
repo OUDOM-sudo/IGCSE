@@ -1,0 +1,28 @@
+body {
+  margin: 20px;
+  background-color: lightgray; 
+}
+
+h1 {
+  text-align: center; 
+  color: darkgreen;
+}
+        
+img {
+ border: 1px solid black; 
+  width: 200px; 
+  height: 200px;
+  
+}
+
+ul {
+  background: powderblue;
+  padding: 20px;
+}
+
+ul li {
+  background: mistyrose;
+  color: darkblue;
+  margin: 5px;
+  padding: 10px; 
+}
